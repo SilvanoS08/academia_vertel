@@ -54,8 +54,8 @@ export interface AthleteTestimonial {
 }
 
 export const HERO_MEDIA = {
-  src: '/src/assets/images/hero_gym_architecture_1796856831351.jpg',
-  alt: 'Interior arquitetônico da academia VÉRTICE com racks olímpicos pretos, paredes de concreto aparente e iluminação linear.',
+  src: '/src/assets/images/hero_gym_clean_modern_1796863412984.jpg',
+  alt: 'Ambiente clean e iluminado da academia VÉRTICE com grandes janelas de vidro, aparelhos modernos de musculação e cardio, e público diversificado treinando.',
 };
 
 export const LAUNCH_METRICS: LaunchMetric[] = [
